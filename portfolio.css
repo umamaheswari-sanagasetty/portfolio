@@ -1,0 +1,83 @@
+*{
+    margin:0%;
+    /* border:1px solid red; */
+    font-family:calibri;
+}
+.navbar{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    background-color:black;
+    padding:5px;
+}
+.navbar a{
+    text-decoration:none;
+    color:white;
+}
+.navbar a:hover{
+    text-decoration:underline;
+}
+
+#about{
+    display:flex;
+    flex-direction:row;
+    background-image:url(./bubbles.jpg);
+    background-repeat:repeat;
+    background-size:cover;
+    background-position:center;
+    width:100vw;
+    height:80vh;
+    padding:50px;
+}
+.aboutcontent h1,p,h3,button{
+    margin-top:40px;
+
+}
+.aboutcontent button{
+    background-color:black;
+    color:white;
+    padding:9px 40px;
+    border:none;
+    border-radius:30px 20px;
+}
+
+#education{
+    background-color: black;
+    color:white;
+    padding:40px;
+}
+#education table,th{
+    border:1px solid white;
+}
+#education table{
+    width:100%;
+}
+#education th,td{
+    padding:10px;
+    text-align:center;
+}
+
+#skills{
+    display:flex;
+    flex-direction:row;
+    padding:50px;
+    flex-wrap:wrap;
+}
+#skills .card{
+    border:0.8px solid grey;
+    margin-right:10px;
+    padding:10px;
+    width:20%;
+    text-align:center;
+    margin-top:3%;
+}
+#skills .card img{
+    width:40%;
+}
+
+.heading{
+    text-align:center;
+    font-size:40px;
+    margin-top:20px;
+}
